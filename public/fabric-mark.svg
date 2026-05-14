@@ -1,0 +1,13 @@
+<svg width="640" height="360" viewBox="0 0 640 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="360" fill="#040504"/>
+  <path d="M80 250C180 120 280 294 384 136C440 50 520 82 568 146" stroke="#74D8E8" stroke-width="5" stroke-linecap="round"/>
+  <path d="M80 118C172 206 252 80 342 176C424 264 500 212 568 96" stroke="#86EFAC" stroke-width="3" stroke-linecap="round"/>
+  <path d="M126 270C250 242 262 186 360 206C456 226 494 288 572 250" stroke="#E8C16A" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="162" cy="144" r="24" fill="#07100E" stroke="#86EFAC" stroke-width="2"/>
+  <circle cx="322" cy="180" r="34" fill="#07100E" stroke="#74D8E8" stroke-width="2"/>
+  <circle cx="486" cy="128" r="26" fill="#07100E" stroke="#E8C16A" stroke-width="2"/>
+  <circle cx="398" cy="244" r="18" fill="#07100E" stroke="#B7A6FF" stroke-width="2"/>
+  <rect x="38" y="30" width="564" height="300" rx="0" stroke="white" stroke-opacity="0.12"/>
+  <text x="56" y="62" fill="#F5F7F3" font-family="Arial, sans-serif" font-size="18" font-weight="700">Inference Coordination Fabric</text>
+  <text x="56" y="88" fill="#9AA39A" font-family="Arial, sans-serif" font-size="12">Deterministic topology observatory</text>
+</svg>
