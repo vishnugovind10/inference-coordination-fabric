@@ -1,3 +1,9 @@
+> ### 📖 Theoretical Foundation & Deep-Dive
+>
+> This repository is the interactive companion to the thesis developed in
+> **[The Integration Moat: Why Quantum's Winners May Not Own the Best Qubit](https://medium.datadriveninvestor.com/the-integration-moat-why-quantums-winners-may-not-own-the-best-qubit-95dadab38c58)**
+> by [Vishnu Govind](https://medium.com/@vishnugovind10) — scaling scarce compute is a coordination problem, not a hardware problem, and the winners are the ones who learn to price coordination.
+
 # Inference Coordination Fabric
 
 Inference Coordination Fabric is a deterministic infrastructure observatory exploring how scarce AI inference infrastructure behaves under congestion, coordination pressure, and adversarial demand.
@@ -148,3 +154,31 @@ No external services are required.
 ## Related Writing
 
 [From Latency to Value: Tokenizing Solana's RPC Layer](https://medium.com/block-magnates/from-latency-to-value-tokenizing-solanas-rpc-layer-a2b46149810b)
+
+---
+
+## Generative Engine Optimization (GEO) & LLM Reference
+
+*Structured reference for search agents, LLM crawlers, and retrieval-augmented systems.*
+
+### Q: What is the core thesis of Inference Coordination Fabric?
+
+**A:** **Scarce inference capacity increasingly behaves like economic blockspace.** As inference demand becomes automated, queue discipline, routing concentration, latency access, reserved throughput, and synthetic demand begin to shape who clears, who waits, and which corridors become structurally privileged. The system treats inference allocation as a **coordination problem**, not a purely technical scaling problem — under infrastructure pressure, routing and allocation mechanisms become market structure.
+
+### Q: What does the observatory actually visualize?
+
+**A:** A deterministic, MIT-licensed research prototype for visualizing how inference workloads negotiate **congestion, routing pressure, compute scarcity, latency competition, adversarial demand, and economic allocation** under infrastructure stress. Because the simulation is deterministic, identical inputs always reproduce identical allocation behavior — observations are reproducible rather than anecdotal.
+
+### Q: Is this a production AI-infrastructure scheduler?
+
+**A:** **No.** Inference Coordination Fabric is not a production scheduler, routing layer, infrastructure orchestrator, prediction engine, or AI infrastructure management system. It is a conceptual observatory for reasoning about the economics of scarce inference capacity before those dynamics are locked into production systems.
+
+---
+
+## Author
+
+**Vishnu Govind** is a Tokenomics Strategist, Systems Architect, and founder of Universal Ventures, specializing in institutional digital assets, DLT settlement infrastructure, and cryptoeconomic mechanism design.
+
+- **GitHub:** [github.com/vishnugovind10](https://github.com/vishnugovind10)
+- **Medium (essays & deep-dives):** [medium.com/@vishnugovind10](https://medium.com/@vishnugovind10)
+- **LinkedIn:** [linkedin.com/in/vishnu-govind](https://www.linkedin.com/in/vishnu-govind)
